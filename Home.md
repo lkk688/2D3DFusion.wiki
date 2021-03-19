@@ -1,4 +1,3 @@
-Welcome to the 3DDepth wiki!
 
 ## Kitti data format
 Kitti data collection platform [link](http://www.cvlibs.net/datasets/kitti/setup.php):
